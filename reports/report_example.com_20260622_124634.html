@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subdomain Recon Report - example.com</title>
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: #0d0d0d;
+      color: #e0e0e0;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(8px);
+      border-radius: 12px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+    }
+    h1 {
+      text-align: center;
+      color: #00b4d8;
+      margin-bottom: 0.5rem;
+    }
+    .meta {
+      text-align: center;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+      color: #a0a0a0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 2rem;
+    }
+    th, td {
+      padding: 0.75rem;
+      text-align: left;
+    }
+    th {
+      background: #1a1a1a;
+      color: #00b4d8;
+    }
+    tr:nth-child(even) {
+      background: rgba(255,255,255,0.02);
+    }
+    a {
+      color: #66fcf1;
+      word-break: break-all;
+    }
+    .section-title {
+      font-size: 1.25rem;
+      margin-top: 2rem;
+      margin-bottom: 0.5rem;
+      color: #45a29e;
+    }
+    .badge {
+      display: inline-block;
+      background: #45a29e;
+      color: #0d0d0d;
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      margin-left: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Subdomain Recon Report</h1>
+    <div class="meta">Domain: <strong>example.com</strong> • Generated: 2026-06-22 12:46:34 UTC</div>
+
+    <div class="section-title">Summary</div>
+    <ul>
+      <li>Total subdomains discovered: 10 <span class="badge">10</span></li>
+      <li>Live HTTP services: 0 <span class="badge">0</span></li>
+      <li>Potential takeovers: 0 <span class="badge">0</span></li>
+    </ul>
+
+    <div class="section-title">Discovered Subdomains</div>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Subdomain</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>as207960 test intermediate - example.com</td></tr>
+        <tr><td>2</td><td>dev.example.com</td></tr>
+        <tr><td>3</td><td>example.com</td></tr>
+        <tr><td>4</td><td>m.example.com</td></tr>
+        <tr><td>5</td><td>m.testexample.com</td></tr>
+        <tr><td>6</td><td>products.example.com</td></tr>
+        <tr><td>7</td><td>subjectname@example.com</td></tr>
+        <tr><td>8</td><td>support.example.com</td></tr>
+        <tr><td>9</td><td>user@example.com</td></tr>
+        <tr><td>10</td><td>www.example.com</td></tr>
+      </tbody>
+    </table>
+
+    <div class="section-title">Live HTTP Probes</div>
+    <table>
+      <thead>
+        <tr><th>#</th><th>URL</th><th>Status</th><th>Server</th><th>Title</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><a href="dev.example.com" target="_blank">dev.example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><a href="m.testexample.com" target="_blank">m.testexample.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><a href="products.example.com" target="_blank">products.example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><a href="subjectname@example.com" target="_blank">subjectname@example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><a href="example.com" target="_blank">example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td><a href="user@example.com" target="_blank">user@example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td><a href="m.example.com" target="_blank">m.example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td><a href="support.example.com" target="_blank">support.example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>9</td>
+          <td><a href="as207960 test intermediate - example.com" target="_blank">as207960 test intermediate - example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>10</td>
+          <td><a href="www.example.com" target="_blank">www.example.com</a></td>
+          <td>N/A</td>
+          <td>N/A</td>
+          <td>N/A</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+</body>
+</html>

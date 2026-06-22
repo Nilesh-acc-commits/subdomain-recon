@@ -1,0 +1,14 @@
+admin
+mail
+webmail
+ftp
+test
+dev
+devops
+staging
+api
+cdn
+blog
+shop
+ns1
+ns2
